@@ -543,7 +543,7 @@ wheels = [
 
 [[package]]
 name = "ninisite-mcp"
-version = "0.1.0"
+version = "0.1.1"
 source = { editable = "." }
 dependencies = [
     { name = "beautifulsoup4" },
@@ -562,7 +562,7 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "beautifulsoup4", specifier = ">=4.12" },
-    { name = "curl-cffi", specifier = ">=0.16.3" },
+    { name = "curl-cffi", specifier = ">=0.16.3,<0.17.1" },
     { name = "httpx", specifier = ">=0.27" },
     { name = "httpx-curl-cffi", specifier = ">=0.1.5" },
     { name = "mcp", specifier = ">=2.2,<3" },
